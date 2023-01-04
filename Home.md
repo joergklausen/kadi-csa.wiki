@@ -57,6 +57,13 @@ WP 3 will translate the results of WP 1 into observational demands, compare them
 * A design study for assimilating the observational data into modeling capacities supporting climate services.
 * A basic outline of standardized climate services that can be provided as routine output from the pan-African climate observation research infrastructure
 
+## [WP4: ](https://github.com/joergklausen/kadi-csa/wiki/WP-3)
+
+![image](https://user-images.githubusercontent.com/34302947/210531916-b17c4ee5-708e-4a78-a853-bda854863c45.png)
+
+### Objectives
+The activities in WP4 will build on previous WPs in the KADI project to develop a knowledge exchange platform that will maximise the dissemination and discussion of information between European and African stakeholders. This WP will hold a series of three online workshops that will endeavour to summarise the current state of knowledge from previous projects and activities on WPs 2 and 3 to provide clarity on our current understanding of infrastructural requirements; to identify knowledge gaps that still need to be addressed and provide an opportunity to reflect and compile the activities and outcomes of the KADI project to further our understanding. This WP will also work to exchange experience within the African scientific community, with particular focus on early career researchers, by providing opportunities for African scientists to undertake training placements at the pilot study sites (WP2) and also through the delivery summer schools at operational observation platforms. The definition of calls and decision processes will be developed during the first months of the project. The Work package is solely organised by TCD with content coming from the other WPs.
+
 # Outreach and Links
 
 See [Outreach and Links](https://github.com/joergklausen/kadi-csa/wiki/Outreach-and-Links)
