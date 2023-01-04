@@ -4,9 +4,11 @@ This repo mainly serves the partnership between Kenya Meteorological Department 
 
 For inquiries, please contact @joergklausen.
 
-# [Meetings](https://github.com/joergklausen/kadi-csa/wiki/Meetings)
+# Meetings
 
-# KADI
+See [Meetings](https://github.com/joergklausen/kadi-csa/wiki/Meetings) for an overview.
+
+# KADI: Introduction and Work Packages
 
 The KADI Coordination and Support Action is a Horizon Europe project in response to the [HORIZON-INFRA-2021-DEV-01](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-infra-2021-dev-01-02;callCode=HORIZON-INFRA-2021-DEV-01;freeTextSearchKeyword=;matchWholeText=true;typeCodes=0,1,2,8;statusCodes=31094501,31094502,31094503;programmePeriod=null;programCcm2Id=null;programDivisionCode=null;focusAreaCode=null;destinationGroup=null;missionGroup=null;geographicalZonesCode=null;programmeDivisionProspect=null;startDateLte=null;startDateGte=null;crossCuttingPriorityCode=null;cpvCode=null;performanceOfDelivery=null;sortQuery=sortStatus;orderBy=asc;onlyTenders=false;topicListKey=callTopicSearchTableState) call and intends to advance the foundations for a pan-African research infrastructure for atmospheric and climate services. It is led by [ICOS](https://www.icos-cp.eu). Specifically, KADI will conceptualize climate change observation in an inter-disciplinary African-European cooperation. The specific objectives of the proposed project are:
 
