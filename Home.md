@@ -9,7 +9,7 @@ This repo mainly serves the partnership between Kenya Meteorological Department 
 
 For inquiries, please contact @joergklausen.
 
-# WP 1
+# [WP 1](https://github.com/joergklausen/kadi-csa/wiki/WP-1)
 
 ![image](https://user-images.githubusercontent.com/34302947/210506732-2d60356a-8e9e-4073-801c-7441a92de955.png)
 
@@ -19,7 +19,7 @@ This work package will investigate the climate services needs of different stake
 This work package will be crucial in building collaborative environment for the implementation of the other work packages of this project, as well as the implementation of the envisaged infrastructures.
 Work Package leaders are UP, UTU and WITS; participating organizations: ICOS, AEMET, UFHB, KMD. All participants will contribute to the two tasks. The team of researchers working on this objective brings together expertise from across regions in Africa as well as from European researchers.
 
-# WP 2
+# [WP 2](https://github.com/joergklausen/kadi-csa/wiki/WP-2)
 
 ![image](https://user-images.githubusercontent.com/34302947/210506975-cc18a660-63ba-40e4-9c9e-910d38d73512.png)
 ![image](https://user-images.githubusercontent.com/34302947/210507032-b0be477d-31db-4672-be92-782d3e1689fc.png)
