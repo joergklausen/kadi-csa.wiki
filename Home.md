@@ -22,7 +22,7 @@ The KADI Coordination and Support Action is a Horizon Europe project in response
 
 ![image](https://user-images.githubusercontent.com/34302947/210506245-08359e5b-3b12-45b5-a5c3-6cd0265eb1f3.png)
 
-## [WP 1: ](https://github.com/joergklausen/kadi-csa/wiki/WP-1)
+## [WP 1: Definition of Required Climate Services](https://github.com/joergklausen/kadi-csa/wiki/WP-1)
 
 ![image](https://user-images.githubusercontent.com/34302947/210506732-2d60356a-8e9e-4073-801c-7441a92de955.png)
 
