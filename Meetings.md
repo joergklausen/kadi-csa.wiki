@@ -1,1 +1,1 @@
-* 2023-01-04
+* [2023-01-04](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2022-01-04)
