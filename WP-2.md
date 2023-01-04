@@ -12,7 +12,7 @@ Pilot leaders: UTU (1) and UP (1) Participants: UFHB (5), KMD (4), MeteoSwiss (0
 
 ...
 
-# Task 2.4: Pilot on lessons learned from existing long-term atmospheric and ecosystem observations
+# [Task 2.4: Pilot on lessons learned from existing long-term atmospheric and ecosystem observations](https://github.com/joergklausen/kadi-csa/wiki/Task-2.4)
 
 Pilot leaders: KMD (4) and MeteoSwiss (4); Participants: EMPA (4), WBF/Agroscope (4,5), HY (1)
 
