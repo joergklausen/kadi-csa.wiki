@@ -56,3 +56,7 @@ WP 3 will translate the results of WP 1 into observational demands, compare them
 * A thorough reflection about the necessary scientific capacities within the infrastructure.
 * A design study for assimilating the observational data into modeling capacities supporting climate services.
 * A basic outline of standardized climate services that can be provided as routine output from the pan-African climate observation research infrastructure
+
+# Outreach and Links
+
+See [Outreach and Links]()
