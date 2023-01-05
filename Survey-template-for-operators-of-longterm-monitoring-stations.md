@@ -16,5 +16,5 @@ NB: The term network may include also 'facility' or 'project'.
 - Was the network established with long-term monitoring in mind, or was it intended for a campaign? If it was for a campaign, was the objective achieved? Was the network dismantled after use ... or did it just die?
 - Are there any reports documenting the use of the observations?
 - Are there existing (climate) services / applications that rely on the network?
-
+- Do you have a 'lessons learnt' report from the project(s) leading up to the network?
 
