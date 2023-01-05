@@ -1,7 +1,8 @@
 Currently, a non-structured brain dump with questions ...
+NB: The term network may include also 'facility' or 'project'.
 
 - When was the network established? In case it is *not* fully operational: what parts are operational, what parts are closed, why were they closed, how long was the network operated?
-- How many stations in the network? What are the observed variables?
+- How many stations in the network? What are the observed variables? What instruments are used?
 - Who (what partners) established the network ? Who initiated the process (came up with the idea, the need, the requirement)?
 - Who is operating it? Was the current operator involved from the beginning?
 - Who is the data owner? What is the data policy? Where can the data be obtained? If data are not freely available, why not? 
