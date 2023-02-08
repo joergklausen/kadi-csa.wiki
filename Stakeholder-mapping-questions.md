@@ -24,6 +24,11 @@ Information needed
 - AQ parameters (PM, NOx, O3)
 - greenhouse gas emissions from anthropogenic (fossil fuel burning, agricultural practices) and natural sources
 
-For inspiration, ICOS (Europe) stakeholder mapping, courtesy of Emanula Salmon (ICOS Head Office), 2020
+
+For inspiration, ICOS (Europe) stakeholder mapping, courtesy of Emmanuel Salmon (ICOS Head Office), 2020
 
 ![Screenshot_ICOS_stakeholdermappping_2020l](https://user-images.githubusercontent.com/73939553/217484472-6ce12d1a-6f88-4344-a3c9-129d2494f873.PNG)
+
+
+Stakeholder mapping, WMO Greenhouse Gas Monitoring Initiative, screenshot from document for the attention of the WMO Executive Council, February 2023.
+![Screenshot_WMO_greenhousegasmonitoringinitiative_ForWMOexecutivecouncil](https://user-images.githubusercontent.com/73939553/217484864-2b9814bf-cba0-4ce1-923b-87b58f0ef1cd.PNG)
