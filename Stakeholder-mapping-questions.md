@@ -22,4 +22,8 @@ Information needed
 - rainfall
 - wind, temperature
 - AQ parameters (PM, NOx, O3)
-- greenhouse gas emissions from anthropogenic (fossil fuel burning, agricultural practices) and natural sources 
+- greenhouse gas emissions from anthropogenic (fossil fuel burning, agricultural practices) and natural sources
+
+For inspiration, ICOS (Europe) stakeholder mapping, courtesy of Emanula Salmon (ICOS Head Office), 2020
+
+![Screenshot_ICOS_stakeholdermappping_2020l](https://user-images.githubusercontent.com/73939553/217484472-6ce12d1a-6f88-4344-a3c9-129d2494f873.PNG)
