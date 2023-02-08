@@ -22,3 +22,4 @@ Information needed
 - rainfall
 - wind, temperature
 - AQ parameters (PM, NOx, O3)
+- greenhouse gas emissions from anthropogenic (fossil fuel burning, agricultural practices) and natural sources 
