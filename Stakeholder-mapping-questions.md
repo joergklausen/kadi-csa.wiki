@@ -31,7 +31,6 @@ List of stakeholders
 - NEMA
 - universities
 - city councils
-- ...
 ** Additional stakeholders ** (From past mapping exercise)
 * Ministry of agriculture
 * National Irrigation Board
