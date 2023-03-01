@@ -32,6 +32,60 @@ List of stakeholders
 - universities
 - city councils
 - ...
+** Additional stakeholders ** (From past mapping exercise)
+* Ministry of agriculture
+* National Irrigation Board
+* ICRISAT
+* East African Farmers Federation
+* East Afrian Grain Council
+* Sugar Research Foundation
+* Kenya Agricultural and Livestock Research Organization (KALRO)
+* International Centre for Research in Agroforestry (ICRAF)
+* Kenya Forestry Research Institute
+* New KCC
+* Brookside Daily Ltd
+* Githunguri Dairy Farmers Co-op Society
+* Delamere Estate
+* Sasini Tea
+* Faida Seeds Kenya
+* Desert Locust Control Organization in East Africa
+* Tea Board of Kenya Ltd.
+* Agricultural Development Corporation
+* Kenya Forest Service (KFS)
+* Kenya Forest Research Institute (KEFRI)
+* Kenya Tea Development Agency (KTDA)
+* Transmara Sugar Company
+* Agriculture and Food Authority
+* Ministry of water and Sanitation
+* National Water Conservation and Pipeline Corporation(NWCPC)
+* National Water Harvesting and Storage Authority
+* National Water Harvesting and Storage Authority (NWHSA)
+* Lake Victoria Basin Corporation (LVBC)
+* Tana and Athi Rivers Development Corporation
+* Water Resources Authority (WRA)
+* Kenya Water Institute (KEWI)
+* Kenya Water Towers
+* National Water Conservation
+* Nairobi Water and Sewerage COMPANY
+* KETRACO
+* Kenya Electricity Generating Company (KENGEN)
+* Geothermal Development Company (GDC)
+* Kenya Power and Lighting Company Limited (KPLC)
+* Kenya Pipeline Corporation
+* Ministry of Energy and Petroleum
+* Kenya Nuclear Electricity Board
+* Lake Turkana Wind Power Company
+* Tullow oil
+* Oil and gas transport services
+* Kenya Red Cross
+* National disaster operation centre
+* Kenya defense forces
+* National police service
+* National drought management authority
+* National Disaster Management Unit
+* St John Ambulance Kenya
+* Community based organisations
+
 
 Information needed
 - rainfall
