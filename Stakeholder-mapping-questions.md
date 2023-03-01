@@ -6,6 +6,13 @@ Please add proposed questions here
 - Area of interest, e.g., [application area](http://codes.wmo.int/wmdr/ApplicationArea)
 - Requirements: what kind of information do you need, how often, for what purpose, acceptable delay, what happens if you *don't* have acces to this information?
 - User story: tell us about a typical use case you have
+What kind of weather/climate information do you receive? 
+How do you receive this weather/climate information? 
+What is the current lead time for receiving weather and climate information? Is this sufficient for your sector or organizational needs?
+What is the perception rating of weather/climate information by your organization in terms of; accuracy, adequacy, timeliness, clarity, satisfaction, availability. Where 1 is very low, 2 is low, 3 is moderate, 4 is high and 5 is very high
+What kind of decisions do you make with weather/climate information that you receive? 
+What would make it easier for you to include weather and climate information in decision-making processes in your organisation/department?
+How would you rate the willingness of your organization to pay for some of the weather/climate services to improve on their operations? Where 1 is very low, 2 is low, 3 is moderate, 4 is high and 5 is very high  
 
 
 List of stakeholders
