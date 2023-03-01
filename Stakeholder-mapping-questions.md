@@ -14,6 +14,12 @@ Please add proposed questions here
 * What would make it easier for you to include weather and climate information in decision-making processes in your organisation/department?
 * How would you rate the willingness of your organization to pay for some of the weather/climate services to improve on their operations? Where 1 is very low, 2 is low, 3 is moderate, 4 is high and 5 is very high  
 
+**General Public Questions**
+* Have you ever received weather/climate information before? If yes, what kind?
+* How do you receive this/these weather/climate information? 
+* In what format do you prefer to receive weather/climate information? 
+* How useful is the weather/climate information you receive for your needs?
+
 
 List of stakeholders
 - KMD
