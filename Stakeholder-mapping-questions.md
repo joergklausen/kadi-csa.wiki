@@ -19,6 +19,8 @@ Please add proposed questions here
 * How do you receive this/these weather/climate information? 
 * In what format do you prefer to receive weather/climate information? 
 * How useful is the weather/climate information you receive for your needs?
+* Do you easily understand the weather/climate information you receive? If no, what could be better? or why?
+* What kind of decisions do you make with weather/climate information that you receive? 
 
 
 List of stakeholders
