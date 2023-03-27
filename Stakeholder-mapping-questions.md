@@ -33,17 +33,18 @@ List of stakeholders
 - city councils
 
 **Additional stakeholders** (From past mapping exercise)
-* Ministry of agriculture
+* KenGen - Willis Otieno (wochieng@kengen.co.ke)
+* Ministry of agriculture - Veronica Ndetu (nzilani2014@gmail.com)
 * National Irrigation Board
 * ICRISAT
 * East African Farmers Federation
-* East Afrian Grain Council
+* East African Grain Council
 * Sugar Research Foundation
 * Kenya Agricultural and Livestock Research Organization (KALRO)
 * International Centre for Research in Agroforestry (ICRAF)
 * Kenya Forestry Research Institute
 * New KCC
-* Brookside Daily Ltd
+* Brookside Daily Ltd - Beatrice Otieno (Beatrice.Otieno@brookside.co.ke)
 * Githunguri Dairy Farmers Co-op Society
 * Delamere Estate
 * Sasini Tea
@@ -77,7 +78,7 @@ List of stakeholders
 * Lake Turkana Wind Power Company
 * Tullow oil
 * Oil and gas transport services
-* Kenya Red Cross
+* Kenya Red Cross - Zachary Misiani (zacharymisiani@gmail.com)
 * National disaster operation centre
 * Kenya defense forces
 * National police service
@@ -85,6 +86,7 @@ List of stakeholders
 * National Disaster Management Unit
 * St John Ambulance Kenya
 * Community based organisations
+* Kenya Civil Aviation Authority - Francis Mwangi (fmwangi@kcaa.or.ke)
 
 
 Information needed
