@@ -87,6 +87,7 @@ List of stakeholders
 * St John Ambulance Kenya
 * Community based organisations
 * Kenya Civil Aviation Authority - Francis Mwangi (fmwangi@kcaa.or.ke)
+* National Disaster Operations Centre - Col. Kigotho (njagi@ndockenya.org)
 
 
 Information needed
