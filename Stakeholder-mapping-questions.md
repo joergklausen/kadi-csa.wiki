@@ -35,20 +35,21 @@ List of stakeholders
 **Additional stakeholders** (From past mapping exercise)
 * KenGen - Willis Otieno (wochieng@kengen.co.ke)
 * Ministry of agriculture - Veronica Ndetu (nzilani2014@gmail.com)
-* National Irrigation Board
-* ICRISAT
-* East African Farmers Federation
-* East African Grain Council
-* Sugar Research Foundation
-* Kenya Agricultural and Livestock Research Organization (KALRO)
-* International Centre for Research in Agroforestry (ICRAF)
-* Kenya Forestry Research Institute
-* New KCC
+* National Irrigation Board - Eng. Charles Muasya (nib@nib.or.ke)
+* ICRISAT - Dr. Lievens Claessens (i.claessens@cgiar.org)
+* East African Farmers Federation - Stephen Muchiri (smuchiri@eaffu.org)
+* East African Grain Council - Gerald Makau Masila (gmasila@eagc.org)
+* Sugar Research Foundation - (kesref@kesref.org)
+* Kenya Agricultural and Livestock Research Organization (KALRO) - Getrude Alwora (info@crf.co.ke)
+* International Centre for Research in Agroforestry (ICRAF) - Anne Omollo (icraf@cgiar.org)
+* Kenya Forestry Research Institute - Dr. Gabriel Muturi (director@kefri.org) 
+* Regional Centre for Mapping of Resources for Development - Anastasia Wahome (awahome@rcmrd.org
+* New KCC - Stacy Too/Damaris Chirchir (stacy.too@newkcc.co.ke)(damaris.chirchir@newkcc.co.ke)
 * Brookside Daily Ltd - Beatrice Otieno (Beatrice.Otieno@brookside.co.ke)
-* Githunguri Dairy Farmers Co-op Society
-* Delamere Estate
-* Sasini Tea
-* Faida Seeds Kenya
+* Githunguri Dairy Farmers Co-op Society - (freshadairy@fresh.co.ke)
+* Delamere Estate - (delamere@africaonline.co.ke)
+* Sasini Tea - G.P Otieno (info@sasini.co.ke)
+* Faida Seeds Kenya - Charles Ng'ang'a (Charles.nganga@faidaseeds.com)
 * Desert Locust Control Organization in East Africa
 * Tea Board of Kenya Ltd.
 * Agricultural Development Corporation
