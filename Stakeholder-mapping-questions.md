@@ -69,9 +69,9 @@ List of stakeholders
 * Kenya Water Towers
 * National Water Conservation
 * Nairobi Water and Sewerage COMPANY
-* KETRACO
+* KETRACO - (info@ketraco.co.ke)
 * Kenya Electricity Generating Company (KENGEN)
-* Geothermal Development Company (GDC)
+* Geothermal Development Company (GDC) - 
 * Kenya Power and Lighting Company Limited (KPLC)
 * Kenya Pipeline Corporation
 * Ministry of Energy and Petroleum
