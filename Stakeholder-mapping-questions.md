@@ -50,8 +50,8 @@ List of stakeholders
 * Delamere Estate - (delamere@africaonline.co.ke)
 * Sasini Tea - G.P Otieno (info@sasini.co.ke)
 * Faida Seeds Kenya - Charles Ng'ang'a (Charles.nganga@faidaseeds.com)
-* Desert Locust Control Organization in East Africa
-* Tea Board of Kenya Ltd.
+* Desert Locust Control Organization in East Africa - James M. Gatimu (operations@dlocea.org)
+* Tea Board of Kenya Ltd. - 
 * Agricultural Development Corporation
 * Kenya Forest Service (KFS)
 * Kenya Forest Research Institute (KEFRI)
