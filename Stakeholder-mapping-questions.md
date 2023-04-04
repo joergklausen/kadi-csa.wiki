@@ -51,15 +51,15 @@ List of stakeholders
 * Sasini Tea - G.P Otieno (info@sasini.co.ke)
 * Faida Seeds Kenya - Charles Ng'ang'a (Charles.nganga@faidaseeds.com)
 * Desert Locust Control Organization in East Africa - James M. Gatimu (operations@dlocea.org)
-* Tea Board of Kenya Ltd. - 
-* Agricultural Development Corporation
-* Kenya Forest Service (KFS)
-* Kenya Forest Research Institute (KEFRI)
-* Kenya Tea Development Agency (KTDA)
-* Transmara Sugar Company
-* Agriculture and Food Authority
-* Ministry of water and Sanitation
-* National Water Conservation and Pipeline Corporation(NWCPC)
+* Tea Board of Kenya Ltd. - Samuel O. Ogola (teaboardk@kenyaweb.com)
+* Agricultural Development Corporation - Managing Director (info@adc.co.ke)
+* Kenya Forest Service (KFS) - B. Omondi (info@kenyaforestservice.org)
+* Kenya Forest Research Institute (KEFRI) - John Ngugi (kiggs2012@gmail.com)
+* Kenya Tea Development Agency (KTDA) - (info@ktdateas.com)
+* Transmara Sugar Company - Rajesh Bhagarva (info@transmarasugar.co.ke)
+* Agriculture and Food Authority - 
+* Ministry of water and Sanitation - 
+* National Water Conservation and Pipeline Corporation(NWCPC) - 
 * National Water Harvesting and Storage Authority
 * National Water Harvesting and Storage Authority (NWHSA)
 * Lake Victoria Basin Corporation (LVBC)
