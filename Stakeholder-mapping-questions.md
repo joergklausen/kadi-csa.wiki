@@ -64,7 +64,7 @@ List of stakeholders
 * National Water Harvesting and Storage Authority (NWHSA)
 * Lake Victoria Basin Corporation (LVBC)
 * Tana and Athi Rivers Development Corporation
-* Water Resources Authority (WRA)
+* Water Resources Authority (WRA) - Mwandoe (mwandoemnyamwezi@gmail.com)
 * Kenya Water Institute (KEWI)
 * Kenya Water Towers
 * National Water Conservation
