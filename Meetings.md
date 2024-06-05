@@ -1,6 +1,5 @@
-* [2024-06-05](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-06-05)
-* [May] ()
-* [2024-04-03] (https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-04-03)
+* [2024-06-05](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024%E2%80%9006%E2%80%9005)
+* [2024-04-03](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-04-03)
 * [2024-03-06](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-03-06)
 * [2024-02-07](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-02-07)
 * [2024-01-10](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-01-10)
