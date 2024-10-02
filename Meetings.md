@@ -1,3 +1,4 @@
+* [2024-10-02](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-10-02)
 * [2024-09-04](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-09-04)
 * [2024-08-07](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-08-07)
 * [2024-06-05](https://github.com/joergklausen/kadi-csa/wiki/Meeting-2024-04-03)
